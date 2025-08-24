@@ -1,0 +1,5 @@
+streamlit
+requests
+fal_client
+streamlit-image-comparison
+python-dotenv
